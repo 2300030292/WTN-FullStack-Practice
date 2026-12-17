@@ -19,3 +19,9 @@
 1. Start Eureka Server and backend microservices (`8081` / gateway).
 2. Run the frontend client (`npm install && npm run dev`).
 3. Verify CRUD flows and save screenshots under `screenshots/`.
+
+## Verification Screenshots
+- **Spring Cloud Eureka Dashboard:** ![Spring Cloud Eureka](./screenshots/spring_cloud.png)
+- **Postman API Verification:** ![Postman API](./screenshots/post_man.png)
+- **Angular Dashboard UI:** ![Angular UI](./screenshots/angular.png)
+- **Frontend / Localhost View:** ![Localhost View](./screenshots/local_host.png)
