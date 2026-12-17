@@ -1,0 +1,17 @@
+{
+  "project": "WTN Full-Stack Capstone - Student & Course Management System",
+  "modules": {
+    "backend": "Spring Boot Microservices + REST API",
+    "frontend": "React JS (Vite) & Angular Material Dashboard",
+    "node": "Node.js fs/stream/http utility"
+  },
+  "endpoints": [
+    "GET /api/students",
+    "POST /api/students",
+    "PUT /api/students/{id}",
+    "DELETE /api/students/{id}",
+    "GET /api/courses",
+    "GET /api/courses/{id}",
+    "POST /api/courses"
+  ]
+}
