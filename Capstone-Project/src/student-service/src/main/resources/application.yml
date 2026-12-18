@@ -1,0 +1,18 @@
+server:
+  port: 8081
+spring:
+  application:
+    name: student-service
+  kafka:
+    bootstrap-servers: localhost:9092
+resilience4j:
+  circuitbreaker:
+    instances:
+      courseService:
+        slidingWindowSize: 10
+        failureRateThreshold: 50
+        waitDurationInOpenState: 10s
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
