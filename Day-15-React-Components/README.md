@@ -1,3 +1,11 @@
 # Day-15-React-Components
 
-Wipro TalentNext hands-on lab module ($(C:\Users\naren\Desktop\GITHUB\GIT\WTN-FullStack-Practice\Day-15-React-Components.Name)) in `WTN-FullStack-Practice`.
+Wipro TalentNext hands-on lab module.
+
+## Exercise Checklist
+- [ ] Vite app + Header, Footer, StudentList, StudentDetails, StudentCard
+- [ ] Render 5 student records
+
+## Verification
+- Code: `src/`
+- Captures: `screenshots/`

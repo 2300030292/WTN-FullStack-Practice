@@ -1,3 +1,11 @@
 # Day-16-React-Props-and-State
 
-Wipro TalentNext hands-on lab module ($(C:\Users\naren\Desktop\GITHUB\GIT\WTN-FullStack-Practice\Day-16-React-Props-and-State.Name)) in `WTN-FullStack-Practice`.
+Wipro TalentNext hands-on lab module.
+
+## Exercise Checklist
+- [ ] Props on StudentCard
+- [ ] useState counter, marks calculator (Pass/Fail), student search
+
+## Verification
+- Code: `src/`
+- Captures: `screenshots/`

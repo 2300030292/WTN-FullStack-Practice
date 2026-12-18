@@ -1,3 +1,12 @@
 # Day-02-Spring-Data-JPA
 
-Wipro TalentNext hands-on lab module ($(C:\Users\naren\Desktop\GITHUB\GIT\WTN-FullStack-Practice\Day-02-Spring-Data-JPA.Name)) in `WTN-FullStack-Practice`.
+Wipro TalentNext hands-on lab module.
+
+## Exercise Checklist
+- [ ] Connect MySQL studentdb & application.properties
+- [ ] Student Entity & JpaRepository CRUD
+- [ ] findByDepartment(), findByStudentName(), findByMarksGreaterThan()
+
+## Verification
+- Code: `src/`
+- Captures: `screenshots/`
