@@ -1,0 +1,77 @@
+{
+  "info": {
+    "name": "Agriculture Marketplace Platform (#17)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Register Farmer",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "http://localhost:8080/api/auth/register",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"username\":\"ramesh_demo\",\"email\":\"ramesh.demo@agrimarket.com\",\"password\":\"Pass@123\",\"role\":\"FARMER\"}"
+        }
+      }
+    },
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "http://localhost:8080/api/auth/login",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"username\":\"ramesh_demo\",\"password\":\"Pass@123\"}"
+        }
+      }
+    },
+    {
+      "name": "Create Organic Rice Product",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Authorization", "value": "Bearer {{token}}" }
+        ],
+        "url": "http://localhost:8080/api/products",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"farmerId\":1,\"categoryId\":1,\"name\":\"Organic Sona Masoori Rice\",\"description\":\"100 kg batch\",\"unit\":\"kg\",\"pricePerUnit\":65,\"isOrganic\":true}"
+        }
+      }
+    },
+    {
+      "name": "Place Order",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Authorization", "value": "Bearer {{token}}" }
+        ],
+        "url": "http://localhost:8080/api/orders",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"customerUserId\":1,\"productId\":1,\"quantity\":50,\"totalAmount\":3250,\"shippingAddress\":\"Guntur, Andhra Pradesh\"}"
+        }
+      }
+    },
+    {
+      "name": "Record UPI Payment",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Authorization", "value": "Bearer {{token}}" }
+        ],
+        "url": "http://localhost:8080/api/payments",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"orderId\":1,\"amount\":3250,\"method\":\"UPI\"}"
+        }
+      }
+    }
+  ]
+}
