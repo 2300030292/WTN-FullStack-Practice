@@ -36,9 +36,4 @@ Full-stack microservices platform designed to connect farmers, buyers, and admin
 - **Event Streaming:** `kafka/ProductEventProducer.java` (`@Service`) publishes catalog change events asynchronously to the `agri-product-events` Kafka topic using `KafkaTemplate<String, Object>`.
 - **Seeded Sample Data:** `Organic Sona Masoori Rice` (Grains, `65.0 / kg`).
 
-### Screenshots
-Located under `Capstone-Agriculture-Marketplace/screenshots/`:
-- `angular.png` — Angular frontend view
-- `local_host.png` — Localhost running service view
-- `post_man.png` — Postman API testing output
-- `spring_cloud.png` — Spring Cloud / microservices view
+
