@@ -8,25 +8,33 @@ spring:
       routes:
         - id: auth-service
           uri: lb://auth-service
-          predicates: [Path=/api/auth/**]
+          predicates:
+            - Path=/api/auth/**
         - id: farmer-service
           uri: lb://farmer-service
-          predicates: [Path=/api/farmers/**]
+          predicates:
+            - Path=/api/farmers/**
         - id: product-service
           uri: lb://product-service
-          predicates: [Path=/api/products/**, /api/categories/**]
+          predicates:
+            - Path=/api/products/**
+            - Path=/api/categories/**
         - id: order-service
           uri: lb://order-service
-          predicates: [Path=/api/orders/**]
+          predicates:
+            - Path=/api/orders/**
         - id: payment-service
           uri: lb://payment-service
-          predicates: [Path=/api/payments/**]
+          predicates:
+            - Path=/api/payments/**
         - id: inventory-service
           uri: lb://inventory-service
-          predicates: [Path=/api/inventory/**]
+          predicates:
+            - Path=/api/inventory/**
         - id: notification-service
           uri: lb://notification-service
-          predicates: [Path=/api/notifications/**]
+          predicates:
+            - Path=/api/notifications/**
 eureka:
   client:
     service-url:

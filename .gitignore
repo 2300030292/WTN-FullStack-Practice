@@ -1,12 +1,6 @@
-target/
-.gradle/
-.m2/
-.kube/
-.junie/
-.idlerc/
-*.class
 *.log
-.DS_Store
-
-.vscode/
-package-lock.json
+product-service.log
+target/
+node_modules/
+.env
+.idea/
