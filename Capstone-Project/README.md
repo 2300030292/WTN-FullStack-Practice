@@ -1,27 +1,11 @@
-# Capstone Project — Student & Course Management System
+# Lab Exercise Capstone Project - Student Management System
 
-## Architecture Overview
-- **Backend:** Spring Boot Microservices (`api-gateway`, `student-service`, `course-service`, `eureka-server`)
-- **Frontend:** React (Vite) / Angular SPA consuming REST APIs via Axios / `HttpClient`
-- **Node Utility:** Local file/stream logging and health endpoint
-- **Features:**
-  - Full CRUD for Students & Courses
-  - Protected routes and authentication context
-  - Form validation (Template-driven & Reactive)
-  - Material UI / responsive dashboard table
+A Wipro TalentNext lab exercise capstone project built with a microservices architecture, featuring **JWT RBAC** authentication, **Apache Kafka** event streaming, and a **Student Management System** module.
 
-## Folder Structure
-- `src/` — Capstone architecture config, API contract, and integration notes
-- `screenshots/` — Add UI and API verification screenshots here
-- `README.md` — Project overview and run instructions
+**Student:** Kalyanam Narendra (`2300030292`)
+**Folder:** `Capstone-Project`
 
-## Running Locally
-1. Start Eureka Server and backend microservices (`8081` / gateway).
-2. Run the frontend client (`npm install && npm run dev`).
-3. Verify CRUD flows and save screenshots under `screenshots/`.
-
-## Verification Screenshots
-- **Spring Cloud Eureka Dashboard:** ![Spring Cloud Eureka](./screenshots/spring_cloud.png)
-- **Postman API Verification:** ![Postman API](./screenshots/post_man.png)
-- **Angular Dashboard UI:** ![Angular UI](./screenshots/angular.png)
-- **Frontend / Localhost View:** ![Localhost View](./screenshots/local_host.png)
+## Overview
+- **Type:** Lab Exercise Capstone Project (distinct from `Capstone-Agriculture-Marketplace`)
+- **Module:** Student Management System (student records, CRUD workflows, RBAC access)
+- **Stack:** Microservices, JWT RBAC, Apache Kafka
